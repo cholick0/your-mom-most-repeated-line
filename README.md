@@ -8,6 +8,6 @@ Entry for the make.fun bounty "Your Mom's Most Repeated Line": one line, at most
 
 `main.ts` (Node 22) writes the line to `/output/entry.txt`:
 
-> Bangun, sudah subuh! Nanti rezekimu dipatok ayam, terus kamu bilang Ibu nggak bangunin.
+> Bangun, sudah subuh! Nanti rezekimu dipatok ayam, terus kamu bilang, 'Ibu kok nggak bangunin aku?'
 
 The dawn wake-up call every Indonesian kid knows: wake up before your fortune gets pecked by the chickens — and don't claim nobody woke you.
